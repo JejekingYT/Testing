@@ -2,9 +2,22 @@
   "item.snujemods.alexandrite": "Alexandrite Gem",
   "item.snujemods.raw_alexandrite": "Raw Alexandrite",
 
+  "item.snujemods.chisel": "Chisel",
+  "item.snujemods.kohlrabi": "Kohlrabi",
+  "item.snujemods.aurora_ashes": "Aurora Ashes",
+
   "block.snujemods.alexandrite_block": "Block of Alexandrite",
   "block.snujemods.raw_alexandrite_block": "Block of Raw Alexandrite",
+  "block.snujemods.alexandrite_ore": "Alexandrite Ore",
+  "block.snujemods.alexandrite_deepslate_ore": "Alexandrite Deepslate Ore",
+
+  "block.snujemods.magic_block": "Magic Block",
 
   "creativetab.snujemods.alexandrite_items": "Snuje Mod Items",
-  "creativetab.snujemods.alexandrite_blocks": "Snuje Mod Blocks"
+  "creativetab.snujemods.alexandrite_blocks": "Snuje Mod Blocks",
+  "tooltip.snujemods.magic_block.tooltip": "This Block is quite §9Magical§r",
+  "tooltip.snujemods.chisel.shift_down": "This Item changes certain Blocks",
+  "tooltip.snujemods.chisel": "Press §eShift§r for more Information!",
+
+  "tooltip.snujemods.kohlrabi": "This tastes GREAT!"
 }
