@@ -13,6 +13,19 @@
 
   "block.snujemods.magic_block": "Magic Block",
 
+  "block.snujemods.alexandrite_stairs": "Alexandrite Stairs",
+  "block.snujemods.alexandrite_slab": "Alexandrite Slab",
+
+  "block.snujemods.alexandrite_button": "Alexandrite Button",
+  "block.snujemods.alexandrite_pressure_plate": "Alexandrite Pressure Plate",
+
+  "block.snujemods.alexandrite_fence": "Alexandrite Fence",
+  "block.snujemods.alexandrite_fence_gate": "Alexandrite Fence Gate",
+  "block.snujemods.alexandrite_wall": "Alexandrite Wall",
+
+  "block.snujemods.alexandrite_door": "Alexandrite Door",
+  "block.snujemods.alexandrite_trapdoor": "Alexandrite Trapdoor",
+
   "creativetab.snujemods.alexandrite_items": "Snuje Mod Items",
   "creativetab.snujemods.alexandrite_blocks": "Snuje Mod Blocks",
   "tooltip.snujemods.magic_block.tooltip": "This Block is quite §9Magical§r",

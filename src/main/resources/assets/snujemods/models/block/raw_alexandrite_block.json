@@ -1,7 +1,0 @@
-{
-  "parent": "minecraft:block/cube_all",
-  "textures": {
-    "all": "snujemods:block/raw_alexandrite_block"
-  }
-
-}
