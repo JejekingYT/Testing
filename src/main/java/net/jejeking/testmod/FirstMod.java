@@ -4,7 +4,7 @@ import com.mojang.logging.LogUtils;
 import net.jejeking.testmod.block.ModBlocks;
 import net.jejeking.testmod.item.ModCreativeModeTabs;
 import net.jejeking.testmod.item.ModItems;
-import net.minecraft.world.item.CreativeModeTabs;
+import net.jejeking.testmod.sound.ModSounds;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.event.BuildCreativeModeTabContentsEvent;
@@ -38,6 +38,8 @@ public class FirstMod {
 
         ModItems.register(modEventBus);
         ModBlocks.register(modEventBus);
+
+        ModSounds.register(modEventBus);
 
         // Register the item to a creative tab
         modEventBus.addListener(this::addCreative);

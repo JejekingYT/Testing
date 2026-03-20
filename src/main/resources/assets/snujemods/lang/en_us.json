@@ -6,10 +6,39 @@
   "item.snujemods.kohlrabi": "Kohlrabi",
   "item.snujemods.aurora_ashes": "Aurora Ashes",
 
+  "item.snujemods.alexandrite_sword": "Alexandrite Sword",
+  "item.snujemods.alexandrite_pickaxe": "Alexandrite Pickaxe",
+  "item.snujemods.alexandrite_shovel": "Alexandrite Shovel",
+  "item.snujemods.alexandrite_axe": "Alexandrite Axe",
+  "item.snujemods.alexandrite_hoe": "Alexandrite Hoe",
+
+  "item.snujemods.alexandrite_hammer": "Alexandrite Hammer",
+
+  "item.snujemods.alexandrite_helmet": "Alexandrite Helmet",
+  "item.snujemods.alexandrite_chestplate": "Alexandrite Chestplate",
+  "item.snujemods.alexandrite_leggings": "Alexandrite Leggings",
+  "item.snujemods.alexandrite_boots": "Alexandrite Boots",
+
+  "item.snujemods.alexandrite_horse_armor": "Alexandrite Horse Armor",
+
+  "item.snujemods.kaupen_armor_trim_smithing_template": "Kaupen Trim Template",
+
   "block.snujemods.alexandrite_block": "Block of Alexandrite",
   "block.snujemods.raw_alexandrite_block": "Block of Raw Alexandrite",
   "block.snujemods.alexandrite_ore": "Alexandrite Ore",
   "block.snujemods.alexandrite_deepslate_ore": "Alexandrite Deepslate Ore",
+
+  "block.snujemods.alexandrite_end_ore": "Alexandrite End Ore",
+  "block.snujemods.alexandrite_nether_ore": "Alexandrite Nether Ore",
+
+  "block.snujemods.walnut_log": "Walnut Log",
+  "block.snujemods.walnut_planks": "Walnut Planks",
+  "block.snujemods.walnut_wood": "Walnut Wood",
+  "block.snujemods.stripped_walnut_log": "Stripped Walnut Log",
+  "block.snujemods.stripped_walnut_wood": "Stripped Walnut Wood",
+  "block.snujemods.walnut_leaves": "Walnut Leaves",
+
+  "block.snujemods.walnut_sapling": "Walnut Sapling",
 
   "block.snujemods.magic_block": "Magic Block",
 
@@ -26,11 +55,19 @@
   "block.snujemods.alexandrite_door": "Alexandrite Door",
   "block.snujemods.alexandrite_trapdoor": "Alexandrite Trapdoor",
 
+  "block.snujemods.alexandrite_lamp": "Alexandrite Lamp",
+
+  "block.snujemods.honey_berry_bush": "Honey Berry Bush",
+  "item.snujemods.honey_berries": "Honey Berries",
+
   "creativetab.snujemods.alexandrite_items": "Snuje Mod Items",
   "creativetab.snujemods.alexandrite_blocks": "Snuje Mod Blocks",
   "tooltip.snujemods.magic_block.tooltip": "This Block is quite §9Magical§r",
   "tooltip.snujemods.chisel.shift_down": "This Item changes certain Blocks",
   "tooltip.snujemods.chisel": "Press §eShift§r for more Information!",
 
-  "tooltip.snujemods.kohlrabi": "This tastes GREAT!"
+  "tooltip.snujemods.kohlrabi": "This tastes GREAT!",
+
+  "trim_pattern.snujemods.kaupen": "Kaupen Armor Trim",
+  "trim_pattern.snujemods.alexandrite": "Alexandrite Material"
 }

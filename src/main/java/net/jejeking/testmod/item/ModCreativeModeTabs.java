@@ -24,7 +24,25 @@ public class ModCreativeModeTabs {
                         output.accept(ModItems.CHISEL.get());
 
                         output.accept(ModItems.KOHLRABI.get());
+                        output.accept(ModItems.HONEY_BERRIES.get());
                         output.accept(ModItems.AURORA_ASHES.get());
+                        // WEAPONS //
+                        output.accept(ModItems.ALEXANDRITE_SWORD.get());
+                        output.accept(ModItems.ALEXANDRITE_PICKAXE.get());
+                        output.accept(ModItems.ALEXANDRITE_SHOVEL.get());
+                        output.accept(ModItems.ALEXANDRITE_AXE.get());
+                        output.accept(ModItems.ALEXANDRITE_HOE.get());
+
+                        output.accept(ModItems.ALEXANDRITE_HAMMER.get());
+                        // ARMOR //
+                        output.accept(ModItems.ALEXANDRITE_HELMET.get());
+                        output.accept(ModItems.ALEXANDRITE_CHESTPLATE.get());
+                        output.accept(ModItems.ALEXANDRITE_LEGGINGS.get());
+                        output.accept(ModItems.ALEXANDRITE_BOOTS.get());
+                        // HORSE ARMOR //
+                        output.accept(ModItems.ALEXANDRITE_HORSE_ARMOR.get());
+                        // TRIMS //
+                        output.accept(ModItems.KAUPEN_SMITHING_TEMPLATE.get());
 
                     }).build());
 
@@ -37,6 +55,8 @@ public class ModCreativeModeTabs {
                         output.accept(ModBlocks.RAW_ALEXANDRITE_BLOCK.get());
                         output.accept(ModBlocks.ALEXANDRITE_ORE.get());
                         output.accept(ModBlocks.ALEXANDRITE_DEEPSLATE_ORE.get());
+                        output.accept(ModBlocks.ALEXANDRITE_NETHER_ORE.get());
+                        output.accept(ModBlocks.ALEXANDRITE_END_ORE.get());
 
                         output.accept(ModBlocks.MAGIC_BLOCK.get());
 
@@ -52,6 +72,17 @@ public class ModCreativeModeTabs {
 
                         output.accept(ModBlocks.ALEXANDRITE_DOOR.get());
                         output.accept(ModBlocks.ALEXANDRITE_TRAPDOOR.get());
+                        output.accept(ModBlocks.ALEXANDRITE_LAMP.get());
+
+                        output.accept(ModBlocks.WALNUT_LOG.get());
+                        output.accept(ModBlocks.WALNUT_WOOD.get());
+                        output.accept(ModBlocks.STRIPPED_WALNUT_LOG.get());
+                        output.accept(ModBlocks.STRIPPED_WALNUT_WOOD.get());
+
+                        output.accept(ModBlocks.WALNUT_PLANKS.get());
+                        output.accept(ModBlocks.WALNUT_LEAVES.get());
+
+                        output.accept(ModBlocks.WALNUT_SAPLING.get());
 
                     }).build());
 
