@@ -143,6 +143,37 @@ public class ModRecipeProvider extends RecipeProvider implements IConditionBuild
                 .unlockedBy(getHasName(ModItems.ALEXANDRITE.get()), has(ModItems.ALEXANDRITE.get()))
                 .save(pRecipeOutput);
 
+        ShapedRecipeBuilder.shaped(RecipeCategory.COMBAT, ModItems.ECLIPSE_HELMET.get())
+                .pattern("AAA")
+                .pattern("A A")
+                .define('A', ModItems.ECLIPSE_SHARD.get())
+                .unlockedBy(getHasName(ModItems.ECLIPSE_SHARD.get()), has(ModItems.ECLIPSE_SHARD.get()))
+                .save(pRecipeOutput);
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.COMBAT, ModItems.ECLIPSE_CHESTPLATE.get())
+                .pattern("A A")
+                .pattern("AAA")
+                .pattern("AAA")
+                .define('A', ModItems.ECLIPSE_SHARD.get())
+                .unlockedBy(getHasName(ModItems.ECLIPSE_SHARD.get()), has(ModItems.ECLIPSE_SHARD.get()))
+                .save(pRecipeOutput);
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.COMBAT, ModItems.ECLIPSE_LEGGINGS.get())
+                .pattern("AAA")
+                .pattern("A A")
+                .pattern("A A")
+                .define('A', ModItems.ECLIPSE_SHARD.get())
+                .unlockedBy(getHasName(ModItems.ECLIPSE_SHARD.get()), has(ModItems.ECLIPSE_SHARD.get()))
+                .save(pRecipeOutput);
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.COMBAT, ModItems.ECLIPSE_BOOTS.get())
+                .pattern("A A")
+                .pattern("A A")
+                .define('A', ModItems.ECLIPSE_SHARD.get())
+                .unlockedBy(getHasName(ModItems.ECLIPSE_SHARD.get()), has(ModItems.ECLIPSE_SHARD.get()))
+                .save(pRecipeOutput);
+
+
         ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, ModItems.ALEXANDRITE.get(), 9)
                 .requires(ModBlocks.ALEXANDRITE_BLOCK.get())
                 .unlockedBy(getHasName(ModBlocks.ALEXANDRITE_BLOCK.get()), has(ModBlocks.ALEXANDRITE_BLOCK.get())).save(pRecipeOutput);

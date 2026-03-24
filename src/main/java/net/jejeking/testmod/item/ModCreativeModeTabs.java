@@ -26,6 +26,7 @@ public class ModCreativeModeTabs {
                         output.accept(ModItems.KOHLRABI.get());
                         output.accept(ModItems.HONEY_BERRIES.get());
                         output.accept(ModItems.AURORA_ASHES.get());
+                        output.accept(ModItems.AURORA_SHARD.get());
                         // WEAPONS //
                         output.accept(ModItems.ALEXANDRITE_SWORD.get());
                         output.accept(ModItems.ALEXANDRITE_PICKAXE.get());
@@ -34,15 +35,32 @@ public class ModCreativeModeTabs {
                         output.accept(ModItems.ALEXANDRITE_HOE.get());
 
                         output.accept(ModItems.ALEXANDRITE_HAMMER.get());
+
+                        output.accept(ModItems.AURORA_SWORD.get());
                         // ARMOR //
                         output.accept(ModItems.ALEXANDRITE_HELMET.get());
                         output.accept(ModItems.ALEXANDRITE_CHESTPLATE.get());
                         output.accept(ModItems.ALEXANDRITE_LEGGINGS.get());
                         output.accept(ModItems.ALEXANDRITE_BOOTS.get());
+
+                        output.accept(ModItems.AURORA_HELMET.get());
+                        output.accept(ModItems.AURORA_CHESTPLATE.get());
+                        output.accept(ModItems.AURORA_LEGGINGS.get());
+                        output.accept(ModItems.AURORA_BOOTS.get());
+
+                        output.accept(ModItems.ECLIPSE_HELMET.get());
+                        output.accept(ModItems.ECLIPSE_CHESTPLATE.get());
+                        output.accept(ModItems.ECLIPSE_LEGGINGS.get());
+                        output.accept(ModItems.ECLIPSE_BOOTS.get());
                         // HORSE ARMOR //
                         output.accept(ModItems.ALEXANDRITE_HORSE_ARMOR.get());
                         // TRIMS //
                         output.accept(ModItems.KAUPEN_SMITHING_TEMPLATE.get());
+                        // SPAWN EGGS //
+                        output.accept(ModItems.CUSTOM_BOSS_SPAWN_EGG.get());
+                        output.accept(ModItems.METEOR_CORE.get());
+                        output.accept(ModItems.METEOR_SHARD.get());
+                        output.accept(ModItems.METEOR_LOCATOR.get());
 
                     }).build());
 

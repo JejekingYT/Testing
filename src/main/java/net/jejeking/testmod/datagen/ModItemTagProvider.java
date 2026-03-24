@@ -29,10 +29,15 @@ public class ModItemTagProvider extends ItemTagsProvider {
                 .add(ModItems.ALEXANDRITE_HELMET.get())
                 .add(ModItems.ALEXANDRITE_CHESTPLATE.get())
                 .add(ModItems.ALEXANDRITE_LEGGINGS.get())
-                .add(ModItems.ALEXANDRITE_BOOTS.get());
+                .add(ModItems.ALEXANDRITE_BOOTS.get())
+                .add(ModItems.AURORA_HELMET.get())
+                .add(ModItems.AURORA_CHESTPLATE.get())
+                .add(ModItems.AURORA_LEGGINGS.get())
+                .add(ModItems.AURORA_BOOTS.get());
 
         tag(ItemTags.TRIM_MATERIALS)
-                .add(ModItems.ALEXANDRITE.get());
+                .add(ModItems.ALEXANDRITE.get())
+                .add(ModItems.AURORA_SHARD.get());
 
         tag(ItemTags.TRIM_TEMPLATES)
                 .add(ModItems.KAUPEN_SMITHING_TEMPLATE.get());

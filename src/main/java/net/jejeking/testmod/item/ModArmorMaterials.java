@@ -27,6 +27,24 @@ public class ModArmorMaterials {
                 attribute.put(ArmorItem.Type.BODY, 13);
             }), 17, 3.2f, 0.1f, () -> ModItems.ALEXANDRITE.get());
 
+    public static final Holder<ArmorMaterial> AURORA_ARMOR_MATERIAL = register("aurora", Util.make(new EnumMap<>(ArmorItem.Type.class),
+            attribute -> {
+                attribute.put(ArmorItem.Type.BOOTS, 6);
+                attribute.put(ArmorItem.Type.LEGGINGS, 9);
+                attribute.put(ArmorItem.Type.CHESTPLATE, 10);
+                attribute.put(ArmorItem.Type.HELMET, 6);
+                attribute.put(ArmorItem.Type.BODY, 14);
+            }), 20, 3.2f, 0.1f, () -> ModItems.AURORA_SHARD.get());
+
+    public static final Holder<ArmorMaterial> ECLIPSE_ARMOR_MATERIAL = register("eclipse", Util.make(new EnumMap<>(ArmorItem.Type.class),
+            attribute -> {
+                attribute.put(ArmorItem.Type.BOOTS, 6);
+                attribute.put(ArmorItem.Type.LEGGINGS, 9);
+                attribute.put(ArmorItem.Type.CHESTPLATE, 10);
+                attribute.put(ArmorItem.Type.HELMET, 6);
+                attribute.put(ArmorItem.Type.BODY, 14);
+            }), 25, 3.2f, 0.1f, () -> ModItems.ECLIPSE_SHARD.get());
+
     private static Holder<ArmorMaterial> register(String name, EnumMap<ArmorItem.Type, Integer> typeProtection,
                                                   int enchantability, float toughness, float knockbackResistance,
                                                   Supplier<Item> ingredientItem) {

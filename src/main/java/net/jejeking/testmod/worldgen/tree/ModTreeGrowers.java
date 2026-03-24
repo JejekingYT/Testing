@@ -10,5 +10,4 @@ import java.util.Optional;
 public class ModTreeGrowers {
     public static final TreeGrower WALNUT = new TreeGrower(FirstMod.MOD_ID + ":walnut",
             Optional.empty(), Optional.of(ModConfiguredFeatures.WALNUT_KEY), Optional.empty());
-
 }

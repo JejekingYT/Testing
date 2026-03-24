@@ -41,6 +41,13 @@ public class ModBlockTagProvider extends BlockTagsProvider {
                 .add(ModBlocks.MAGIC_BLOCK.get())
                 .addTag(BlockTags.NEEDS_DIAMOND_TOOL);
 
+        tag(ModTags.Blocks.NEEDS_AURORA_TOOL)
+                .addTag(BlockTags.NEEDS_DIAMOND_TOOL);
+
+        tag(ModTags.Blocks.INCORRECT_FOR_AURORA_TOOL)
+                .addTag(BlockTags.INCORRECT_FOR_DIAMOND_TOOL)
+                        .remove(ModTags.Blocks.NEEDS_AURORA_TOOL);
+
         tag(ModTags.Blocks.INCORRECT_FOR_ALEXANDRITE_TOOL)
                 .addTag(BlockTags.INCORRECT_FOR_DIAMOND_TOOL)
                 .remove(ModTags.Blocks.NEEDS_ALEXANDRITE_TOOL);

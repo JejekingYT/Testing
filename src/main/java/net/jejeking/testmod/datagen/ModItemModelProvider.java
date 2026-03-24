@@ -49,6 +49,12 @@ public class ModItemModelProvider extends ItemModelProvider {
         basicItem(ModItems.KOHLRABI.get());
         basicItem(ModItems.AURORA_ASHES.get());
 
+        basicItem(ModItems.AURORA_SHARD.get());
+        basicItem(ModItems.ECLIPSE_SHARD.get());
+        basicItem(ModItems.METEOR_CORE.get());
+        basicItem(ModItems.METEOR_SHARD.get());
+        basicItem(ModItems.METEOR_LOCATOR.get());
+
         buttonItem(ModBlocks.ALEXANDRITE_BUTTON, ModBlocks.ALEXANDRITE_BLOCK);
         fenceItem(ModBlocks.ALEXANDRITE_FENCE, ModBlocks.ALEXANDRITE_BLOCK);
         wallItem(ModBlocks.ALEXANDRITE_WALL, ModBlocks.ALEXANDRITE_BLOCK);
@@ -62,16 +68,31 @@ public class ModItemModelProvider extends ItemModelProvider {
         handheldItem(ModItems.ALEXANDRITE_HOE);
         handheldItem(ModItems.ALEXANDRITE_HAMMER);
 
+        handheldItem(ModItems.AURORA_SWORD);
+
         trimmedArmorItem(ModItems.ALEXANDRITE_HELMET);
         trimmedArmorItem(ModItems.ALEXANDRITE_CHESTPLATE);
         trimmedArmorItem(ModItems.ALEXANDRITE_LEGGINGS);
         trimmedArmorItem(ModItems.ALEXANDRITE_BOOTS);
+
+        trimmedArmorItem(ModItems.AURORA_HELMET);
+        trimmedArmorItem(ModItems.AURORA_CHESTPLATE);
+        trimmedArmorItem(ModItems.AURORA_LEGGINGS);
+        trimmedArmorItem(ModItems.AURORA_BOOTS);
+
+        basicItem(ModItems.ECLIPSE_HELMET.get());
+        basicItem(ModItems.ECLIPSE_CHESTPLATE.get());
+        basicItem(ModItems.ECLIPSE_LEGGINGS.get());
+        basicItem(ModItems.ECLIPSE_BOOTS.get());
 
         basicItem(ModItems.ALEXANDRITE_HORSE_ARMOR.get());
         basicItem(ModItems.KAUPEN_SMITHING_TEMPLATE.get());
         basicItem(ModItems.HONEY_BERRIES.get());
 
         saplingItem(ModBlocks.WALNUT_SAPLING);
+
+        withExistingParent(ModItems.CUSTOM_BOSS_SPAWN_EGG.getId().getPath(),
+                mcLoc("item/template_spawn_egg"));
     }
 
     private ItemModelBuilder saplingItem(RegistryObject<Block> item) {

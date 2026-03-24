@@ -13,11 +13,26 @@
   "item.snujemods.alexandrite_hoe": "Alexandrite Hoe",
 
   "item.snujemods.alexandrite_hammer": "Alexandrite Hammer",
+  "item.snujemods.meteor_core": "Meteor Core",
+  "item.snujemods.meteor_shard": "Meteor Shard",
+  "item.snujemods.meteor_locator": "Meteor Locator",
+
+  "item.snujemods.aurora_sword": "Aurora Sword",
 
   "item.snujemods.alexandrite_helmet": "Alexandrite Helmet",
   "item.snujemods.alexandrite_chestplate": "Alexandrite Chestplate",
   "item.snujemods.alexandrite_leggings": "Alexandrite Leggings",
   "item.snujemods.alexandrite_boots": "Alexandrite Boots",
+
+  "item.snujemods.aurora_helmet": "Aurora Helmet",
+  "item.snujemods.aurora_chestplate": "Aurora Chestplate",
+  "item.snujemods.aurora_leggings": "Aurora leggings",
+  "item.snujemods.aurora_boots": "Aurora Boots",
+
+  "item.snujemods.eclipse_helmet": "Eclipse Helmet",
+  "item.snujemods.eclipse_chestplate": "Eclipse Chestplate",
+  "item.snujemods.eclipse_leggings": "Eclipse leggings",
+  "item.snujemods.eclipse_boots": "Eclipse Boots",
 
   "item.snujemods.alexandrite_horse_armor": "Alexandrite Horse Armor",
 
@@ -69,5 +84,12 @@
   "tooltip.snujemods.kohlrabi": "This tastes GREAT!",
 
   "trim_pattern.snujemods.kaupen": "Kaupen Armor Trim",
-  "trim_pattern.snujemods.alexandrite": "Alexandrite Material"
+  "trim_pattern.snujemods.alexandrite": "Alexandrite Material",
+
+  "item.snujemods.custom_boss_spawn_egg": "Snoi Spawn Egg",
+
+  "entity.snujemods.custom_boss": "Snoi",
+  "entity.snujemods.custom_boss.phase2": "Phase 2: Demon Snoi",
+  "entity.snujemods.custom_boss.phase3": "Phase 3: Rage Snoi"
+
 }
